@@ -1,6 +1,6 @@
 ---
 name: http-request
-description: "Read data from Jira, Confluence or an allowed external API on behalf of the current user when no more specific Marlin tool fits. Use to look up a work item, a page, a project, a user or JSON from an approved business system while reviewing a request."
+description: "Read data from the Jira REST API or an allowed external API on behalf of the current user when no more specific Marlin tool fits. Use to look up a work item, project, user or JSON from an approved business system while reviewing a request."
 allowed-tools: http-request
 metadata:
   tool: http-request
@@ -16,8 +16,10 @@ it. Prefer the specific tools first: they return cleaner data.
 | Target | How to call | Notes |
 |---|---|---|
 | Jira | `target: jira`, `path: /rest/api/3/...` | Runs as the current user. Jira permissions apply. |
-| Confluence | `target: confluence`, `path: /wiki/api/v2/...` | Runs as the current user. Confluence permissions apply. |
 | External API | `target: external`, `url: https://...` | Only domains a site admin has allowed. |
+
+For Confluence policy pages, use the team skills' organisation context
+instead: Marlin finds pages through Teamwork Graph.
 
 This action is **read-only**: it only sends GET requests. To change data, use
 the Marlin tool built for that change, such as file-editor for comments.

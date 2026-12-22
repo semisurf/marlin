@@ -1,4 +1,23 @@
+# Dependencies
 node_modules/
-.idea/
 
+# Forge
 /.forge/
+
+# Local settings and secrets
+.env
+.env.*
+!.env.example
+
+# Logs, test and build output
+*.log
+coverage/
+dist/
+
+# Editors, tools and operating systems
+.idea/
+.vscode/
+.claude/settings.local.json
+CLAUDE.local.md
+.DS_Store
+Thumbs.db

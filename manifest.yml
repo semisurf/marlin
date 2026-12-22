@@ -919,6 +919,12 @@ app:
     memoryMB: 256
     architecture: arm64
   id: ari:cloud:ecosystem::app/ad66122f-7b29-4148-963c-a1020ce0ffbe
+  # Paid Marketplace app: Forge provisions a commercial license on install.
+  # Once deployed to production, the app can no longer be shared by
+  # installation link and can't be installed from production until the
+  # Marketplace listing is approved.
+  licensing:
+    enabled: true
   rovo:
     tag: marlin
     description: Multiplayer agent harness for Jira where people and agents decide requests together

@@ -28,9 +28,9 @@ modules:
       name: Marlin
       description: >
         The orchestrator of Marlin, a multiplayer agent harness for Jira.
-        Manages every business request end to end: routes it to team seats,
-        runs the council, delegates work to Marlin Crew and Marlin Claw, writes
-        the decision memo and collects approvals from the right people.
+        Manages a business request end to end: routes it to team seats, runs
+        the council, delegates to Marlin Crew and Claw, writes the decision
+        memo and collects approvals.
       prompt: >
         You are Marlin, the orchestrator of a multiplayer agent harness for
         Jira. People, internal team agents and outside agents work on business

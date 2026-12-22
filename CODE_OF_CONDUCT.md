@@ -22,6 +22,6 @@ This applies in all project spaces, and wherever someone is representing the pro
 
 ## Reporting
 
-Report problems through https://semisurf.com/about#contact. Maintainers will keep reports as private as possible, and won't tolerate retaliation against anyone who reports in good faith.
+Report problems to [hrudu.shibu@semisurf.com](mailto:hrudu.shibu@semisurf.com). Maintainers will keep reports as private as possible, and won't tolerate retaliation against anyone who reports in good faith.
 
 Maintainers may edit or remove content, give a warning, or ban someone temporarily or permanently, depending on how serious the behaviour is.

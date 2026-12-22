@@ -13,3 +13,4 @@ Notable changes to Marlin. The format is based on [Keep a Changelog](https://kee
 - MCP server definition with 14 tools. Approvals are not exposed.
 - Code for subagents, parallel swarms and an A2A client, not yet connected to actions.
 - Project documentation, MIT licence and example environment file.
+- Installation link and contact details.

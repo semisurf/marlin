@@ -2,9 +2,9 @@
 
 ## Reporting a vulnerability
 
-Please don't open a public issue. Contact the maintainers through https://semisurf.com/about#contact and ask for a private channel. Don't include exploit details in the first message.
+Please don't open a public issue. Email [hrudu.shibu@semisurf.com](mailto:hrudu.shibu@semisurf.com) with "Marlin security" in the subject.
 
-Once a private channel is open, tell us what is affected, how to reproduce it, and what an attacker could do. Never include real tokens or customer data.
+Tell us what is affected, how to reproduce it, and what an attacker could do. Never include real tokens or customer data.
 
 ## Supported versions
 

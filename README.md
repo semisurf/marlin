@@ -36,9 +36,15 @@ Actions in development return a `NOT_IMPLEMENTED` error. `web-fetch` and externa
 
 `bash` is a small JavaScript interpreter for text tools such as `grep`, `cut` and `sort`. It never runs real shell commands.
 
+## Install
+
+[**Install Marlin on your Jira site**](https://developer.atlassian.com/console/install/ad66122f-7b29-4148-963c-a1020ce0ffbe?signature=AYABeIonqapeIbu4TWqwI%2BiVnOcAAAADAAdhd3Mta21zAEthcm46YXdzOmttczp1cy13ZXN0LTI6NzA5NTg3ODM1MjQzOmtleS83MDVlZDY3MC1mNTdjLTQxYjUtOWY5Yi1lM2YyZGNjMTQ2ZTcAuAECAQB4CxqLTo9l4lqXuFjNim1xJM%2Bp%2F3TVP9xHS2BrU5DRRucBQpnastQwU%2FFGNOaTJWsNMQAAAH4wfAYJKoZIhvcNAQcGoG8wbQIBADBoBgkqhkiG9w0BBwEwHgYJYIZIAWUDBAEuMBEEDJEIfFptjUDDSFQEIAIBEIA7UGhgg7MmQaguaF7aSkdHs9tjWTz4%2B5aC2yYI73W%2FZmdpFrea1ChRWTi6QeyC%2FEkFH7zWTPXXsdQDj%2BMAB2F3cy1rbXMAS2Fybjphd3M6a21zOmV1LXdlc3QtMTo3MDk1ODc4MzUyNDM6a2V5LzQ2MzBjZTZiLTAwYzMtNGRlMi04NzdiLTYyN2UyMDYwZTVjYwC4AQICAHi9bVMAkme4qVQX1fQHo6ePw3H40A7cGfz7yrmSfBWMXgEmKDvQJmgwPjeERzuxRbkZAAAAfjB8BgkqhkiG9w0BBwagbzBtAgEAMGgGCSqGSIb3DQEHATAeBglghkgBZQMEAS4wEQQMctNLpjsC4%2FYk9bd6AgEQgDv%2Bo1Pxa5D6rcomRnwIwnfgpSsvVb%2BFw07IVNzUv3Gskx1uaFnkg2lJz96L5ujdZ1zQjwb3bP8Sc9pA2gAHYXdzLWttcwBLYXJuOmF3czprbXM6dXMtZWFzdC0xOjcwOTU4NzgzNTI0MzprZXkvNmMxMjBiYTAtNGNkNS00OTg1LWI4MmUtNDBhMDQ5NTJjYzU3ALgBAgIAeDYASx0XCjkny4iLV6vz%2BKtEGSGT6kdt0QRpkn6D%2FlVEATFFEdp4JhZKGyEHSXjb0pQAAAB%2BMHwGCSqGSIb3DQEHBqBvMG0CAQAwaAYJKoZIhvcNAQcBMB4GCWCGSAFlAwQBLjARBAytJwI1P7Jv8oen%2F0UCARCAO9K7p1vMRsgrgeLL1ll39NZZkNyR89%2Ba2wHHU0R%2FnSGkCgpuxixONz71vpy6nkfSnpvN7e%2BnrHrXhTI3AgAAAAAMAAAQAAAAAAAAAAAAAAAAALBGOk5MxmmsO0aE0V%2BzFCL%2F%2F%2F%2F%2FAAAAAQAAAAAAAAAAAAAAAQAAADKKE6iVSXR353Y%2BUn8mxHeAGkWb1fLIUvWP7Rflfc7Wo60hh0K2pjqc3H4yXLniKHENJhrDLGYgoPaCOs4QC30wSro%3D&product=jira)
+
+You need to be an admin of a Jira Cloud site with Rovo. Choose your site, approve the permissions, then open Rovo Chat and pick an agent. Marlin is in early development, so try it on a test site first.
+
 ## Getting started
 
-You need Node.js, the [Forge CLI](https://developer.atlassian.com/platform/forge/getting-started/), and a Jira Cloud site with Rovo where you are an admin.
+To run your own copy, you need Node.js, the [Forge CLI](https://developer.atlassian.com/platform/forge/getting-started/), and a Jira Cloud site with Rovo where you are an admin.
 
 ```sh
 git clone https://github.com/semisurf/marlin.git
@@ -47,7 +53,7 @@ npm install
 forge login
 ```
 
-To run your own copy, register it. This replaces the app ID in `manifest.yml` with yours:
+Register your copy. This replaces the app ID in `manifest.yml` with yours:
 
 ```sh
 forge register
@@ -61,7 +67,9 @@ forge deploy --non-interactive -e development
 forge install --non-interactive --site your-site.atlassian.net --product jira --environment development
 ```
 
-Open Rovo Chat, choose an agent and try:
+## Try it
+
+Open Rovo Chat, choose an agent and ask:
 
 - Marlin: "Show me the teams and their approvers"
 - Marlin Crew: "Show me the Legal team's profile"
@@ -96,6 +104,10 @@ skills/tools/      One Rovo skill per tool
 ## More
 
 [Roadmap](ROADMAP.md) · [Changelog](CHANGELOG.md) · [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md) · [Code of conduct](CODE_OF_CONDUCT.md)
+
+## Contact
+
+Questions or feedback: [open an issue](https://github.com/semisurf/marlin/issues) or email [hrudu.shibu@semisurf.com](mailto:hrudu.shibu@semisurf.com).
 
 ## Licence
 
